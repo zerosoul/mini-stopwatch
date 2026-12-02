@@ -1,6 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import Icon from '../assets/img/icon.png';
+import DongDongPark from './DongDongPark';
 const Wrapper = styled.section`
   height: 20vh;
   background: rgba(22, 22, 22, 0.2);
@@ -47,6 +48,14 @@ const Wrapper = styled.section`
         color: #666;
       }
     }
+    .ddp {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: #999;
+      a {
+        color: #666;
+      }
+    }
   }
 `;
 export default function Modal({ visible = false, closeModal }) {
@@ -64,6 +73,7 @@ export default function Modal({ visible = false, closeModal }) {
         <p>
           <a href="//github.com/zerosoul/mini-stopwatch">Source Code</a>
         </p>
+        <DongDongPark lang="en" className="ddp" />
       </div>
     </Wrapper>
   );
